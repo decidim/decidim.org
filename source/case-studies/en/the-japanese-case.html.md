@@ -1,7 +1,7 @@
 ---
 date: 2026.11.17
-title: "Japan's first municipal Decidim: six years of participation, from a Smart City vision to redesigning the station area"
-subtitle: Kakogawa City (Hyogo Prefecture) launched Japan's first municipal Decidim in October 2020. Across 25 participatory processes residents have co-created from its Smart City Vision to the new naming of a public facility or the redesign of the main station area
+title: 'Kakogawa’s participatory portfolio: six years of Decidim in Japan'
+subtitle: Six years of participatory policy-making, from a Smart City vision to the naming of a building and the redesign of a station area.
 website: https://kakogawa.diycities.jp/
 website_link_text: Kakogawa instance
 gallery:
@@ -29,7 +29,7 @@ region: Japan
 results_title: ''
 results:
   - metric: Total participants
-    value: 7,416 registered users
+    value: '7,416'
     label: ''
   - metric: Proposals submitted
     value: '540'
