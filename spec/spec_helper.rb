@@ -23,6 +23,9 @@ Capybara.register_driver :selenium_chrome do |app|
   options = Selenium::WebDriver::Chrome::Options.new(
     args: %w(--headless=new --no-sandbox --disable-gpu --disable-dev-shm-usage)
   )
+  # Chrome 158 rejects the "*" origin Capybara 3.40 sends on reset
+  # (https://github.com/teamcapybara/capybara/issues/2865).
+  options.browser_version = "157"
   Capybara::Selenium::Driver.new(app, browser: :chrome, options:)
 end
 
