@@ -1,5 +1,5 @@
 ---
-date: "2026-01-04"
+date: 2026-01-04
 title: 'Brazils Participatory Plurianual Plan: embedding citizen participation in federal strategic planning'
 subtitle: A strategic planning process that led to the launch of the Brasil Participativo platform
 website: https://brasilparticipativo.presidencia.gov.br/
@@ -19,10 +19,10 @@ region: Brazil
 results_title: ''
 results:
   - metric: Proposals submitted
-    value: 'Proposals submitted in the Plan Plurianual (2024-2027): 8,254 proposals'
-    label: ''
+    value: '8,254'
+    label: Proposals submitted in the Plan Plurianual (2024-2027)
   - metric: Total participants
-    value: 'Total participants: 1,419,729 direct interactions, all validated through Brazil’s secure public digital identity system'
+    value: '1,419,729'
     label: ''
 results_conclusion: 76% of proposals were incorporated into the Plan, 58% were fully integrated and 14% were partially integrated and 40 Government Ministries and Agencies were involved
 description_title: Key points
@@ -127,6 +127,6 @@ partners:
   - logo: /uploads/use-case-brazil-dataprev-logo.png
     name: Dataprev
 collaboration_text: This use case has been written in collaboration with the Secretaria-Geral da Presidência da República, Cidade Democratica, University of Brasilia and LabLivre
-testimonial_link_text: President’s speech presenting the participatory process
 testimonial_link: https://www.youtube.com/watch?v=gTImfgUw6v4
+testimonial_link_text: President’s speech presenting the participatory process
 ---
