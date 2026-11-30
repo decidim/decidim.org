@@ -43,14 +43,14 @@ phases:
     count_label: (April to July 2023)
     body: This is the first participatory phase of the process using the Brasil Participativo platform.
     components:
-      - description: '**Proposals:** This component allowed the gathering of proposals by thousands of people across the country. Participants could submit and vote on proposals structured by thematic areas aligned with each ministry.'
-      - description: '**Blog:** This component served as a communication and dissemination tool for sharing information about the current process and phases. The continuous update allowed to promote transparency and openness of the process.'
+      - description: '**[Proposals:](https://brasilparticipativo.presidencia.gov.br/processes/programas/f/2/)** This component allowed the gathering of proposals by thousands of people across the country. Participants could submit and vote on proposals structured by thematic areas aligned with each ministry.'
+      - description: '[**Blog:** ](https://brasilparticipativo.presidencia.gov.br/processes/brasilparticipativo/f/26/posts)This component served as a communication and dissemination tool for sharing information about the current process and phases. The continuous update allowed to promote transparency and openness of the process.'
   - title: Prioritization
     count_label: ''
     body: During the same period, participants could vote to prioritize 89 proposals presented by federal government ministries.
     components:
-      - description: '**Proposals:** Again, this component was used to collect votes according to participants preferences.'
-      - description: '**Blog:** The follow-up process was communicated using the blog component and the prioritised proposals were exposed to participants.'
+      - description: '**[Proposals:](https://brasilparticipativo.presidencia.gov.br/processes/programas/f/1/)** Again, this component was used to collect votes according to participants preferences.'
+      - description: '[**Blog:** ](https://brasilparticipativo.presidencia.gov.br/processes/programas/f/84/)The follow-up process was communicated using the blog component and the prioritised proposals were exposed to participants.'
   - title: Submission and Validation by the Ministries
     count_label: (August 2023)
     body: The proposals prioritised by participants were consolidated into a report and sent for analysis by the ministries, who validated and incorporated the suggestions into the final plan.
