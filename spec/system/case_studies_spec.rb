@@ -36,4 +36,10 @@ RSpec.describe "case studies", type: :feature do
 
     expect(page).to have_css("[data-filter-card]", count: 1, text: "Helsinki")
   end
+
+  it "hides every card when nothing matches", :js do
+    fill_in "Search...", with: "No such case study exists!!!"
+
+    expect(page).to have_no_css("[data-filter-card]")
+  end
 end
