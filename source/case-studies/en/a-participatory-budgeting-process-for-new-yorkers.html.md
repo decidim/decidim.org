@@ -63,19 +63,19 @@ phases:
     count_label: Winter Cycle 3
     body: One Borough Assembly is convened per borough. Members are randomly selected to reflect the demographic diversity of their communities. Assembly members meet over four sessions to review public submissions, deliberate on which ideas best address community needs and determine the final ballot.
     components:
-      - description: '- **Borough Assemblies** (Pages): Information on how assemblies work, who can join and the random selection methodology.'
-      - description: '- **Final Ballots** (Pages): The curated ballot for each borough, published after Assembly deliberations concluded, making the shortlisted ideas publicly visible before the vote.'
+      - description: '- **Borough Assemblies** **[(Pages)](https://www.participate.nyc.gov/processes/Citywidepb2024/f/107/)**: Information on how assemblies work, who can join and the random selection methodology.'
+      - description: '- **Final Ballots** **[(Pages)](https://www.participate.nyc.gov/processes/Citywidepb2024/f/84/)**: The curated ballot for each borough, published after Assembly deliberations concluded, making the shortlisted ideas publicly visible before the vote.'
       - description: '- **Assembly Sessions**: The four assembly sessions per borough are managed and communicated through the platform’s Meetings component.'
   - title: Citywide Vote
     count_label: Spring / Summer, Cycle 3
     body: |-
-      Once each Borough Assembly has finalised its ballot, all New Yorkers aged 11 and over are invited to vote on which project ideas they want to see implemented. Voting is open regardless of immigration status or incarceration status. 
+      Once each Borough Assembly has finalised its ballot, all New Yorkers aged 11 and over are invited to [vote ](https://www.participate.nyc.gov/processes/Citywidepb2024/f/72/)on which project ideas they want to see implemented. Voting is open regardless of immigration status or incarceration status. 
 
       Authentication ensures one vote per person while maintaining the lowest possible barrier to account creation.
     components: []
   - title: Project implementation
     count_label: Cycle 2
-    body: After the vote, winning ideas are opened to implementation proposals from community-based organisations. The CEC reviews applications and funds selected to bring projects to life. Implementation runs from Fall of Cycle 2 through Fall of Cycle 3.
+    body: After the vote, [winning ideas](https://www.participate.nyc.gov/processes/Citywidepb2024/f/109/proposals) are opened to [implementation proposals](https://www.participate.nyc.gov/processes/Citywidepb2024/f/73/) from community-based organisations. The CEC reviews applications and funds selected to bring projects to life. Implementation runs from Fall of Cycle 2 through Fall of Cycle 3.
     components: []
 phases_conclusion: ''
 banner_title: TRIE Neighborhood Administrators
