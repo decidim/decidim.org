@@ -107,9 +107,7 @@ optional_section_3: |-
 
   Participants have demonstrated a number of positive outcomes around nutritional literacy as a result of attending the workshops. For example, according to a survey conducted by Hispanic Federation, participants reported a greater ability to use nutrition labels when choosing food and serving sizes. Additionally, participants learned how to identify reputable sources of health information, leading to increased confidence when grocery shopping and cooking. Participants also demonstrated higher levels of attention not only to what they were consuming in relation to their health goals, but also to what their family and community members were consuming. 
 
-  > _"Since I started taking this class, I have been cooking every day and I've even been feeding my neighbor. This means a lot because no one has taken this time to come to our community to talk to us about nutrition.”_ 
-
-  > _-Participant, Learn to Grow and Cook Your Own Food_ 
+  > _Since I started taking this class, I have been cooking every day and I've even been feeding my neighbor. This means a lot because no one has taken this time to come to our community to talk to us about nutrition.                                               -Participant, Learn to Grow and Cook Your Own Food_ 
 
   #### **The 20 Funded Projects**
 
