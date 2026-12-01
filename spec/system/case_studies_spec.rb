@@ -22,12 +22,13 @@ RSpec.describe "case studies", type: :feature do
     expect(page).to have_no_css("[data-filter-card]:not([data-type*='Participatory Budgeting'])")
   end
 
-  it "removes a filter when the chip close button is clicked", :js do
+  it "removes a filter when the chip close button is clicked", :js do # rubocop:disable RSpec/MultipleExpectations
     find("[data-filter-toggle]").click
     check "Finland"
     find("[data-filter-chips] button[aria-label='Remove Finland']").click
 
     expect(page).to have_css("[data-filter-card][data-type='Strategic Planning']", visible: :visible)
+    expect(page).to have_css("[data-filter-card][data-type*='Participatory Budgeting']", minimum: 1)
   end
 
   it "filters cards when typing in the search box", :js do
