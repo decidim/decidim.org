@@ -19,7 +19,7 @@ RSpec.describe "case studies", type: :feature do
     find("[data-filter-toggle]").click
     check "Participatory Budgeting"
 
-    expect(page).to have_css("[data-filter-card][data-type*='Participatory Budgeting']", minimum: 1)
+    expect(page).to have_no_css("[data-filter-card]:not([data-type*='Participatory Budgeting'])")
   end
 
   it "removes a filter when the chip close button is clicked", :js do
