@@ -15,11 +15,12 @@ RSpec.describe "case studies", type: :feature do
     expect(page.status_code).to eq(200)
   end
 
-  it "filters cards when a type filter is selected", :js do
+  it "filters cards when a type filter is selected", :js do # rubocop:disable RSpec/MultipleExpectations
     find("[data-filter-toggle]").click
     check "Participatory Budgeting"
 
-    expect(page).to have_css("[data-filter-card][data-type*='Participatory Budgeting']", count: 2)
+    expect(page).to have_no_css("[data-filter-card]:not([data-type*='Participatory Budgeting'])")
+    expect(page).to have_css("[data-filter-card][data-type*='Participatory Budgeting']", minimum: 1)
   end
 
   it "removes a filter when the chip close button is clicked", :js do
