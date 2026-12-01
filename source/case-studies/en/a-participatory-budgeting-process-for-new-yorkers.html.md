@@ -117,7 +117,7 @@ optional_section_3: |-
   - **Youth & Education:** 	STEAM Enrichment for Bronx Youth; Youth-Led Performing Arts Program; 	Youth Entrepreneurship Program + 'The People's Design by Community' Fellowship; Pathways to a Successful College Career
   - **Family & Social Services:** Young Parent Support and Classes; Support for Parents and Guardians of Amazing Special Kids; Saving for Your Future; Housing Workshops for Older Adults; Support People with Housing Advocacy Groups.
   - **Health & Food:** Learn to Grow and Cook Your Own Food; Community Kitchen with Classes; Healthy Food and Literary Nights for Families and Individuals; Everyone Should be Able to Swim.
-testimonial: '`<iframe width="560" height="315" src="https://www.youtube.com/embed/6XvqTQQmxU8?si=hrSJFqX70_4KHBhY" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>`'
+testimonial: <iframe width="560" height="315" src="https://www.youtube.com/embed/6XvqTQQmxU8?si=hrSJFqX70_4KHBhY" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 partners:
   - logo: /uploads/unnamed.png
     name: NYC Civic Engagement Commission
