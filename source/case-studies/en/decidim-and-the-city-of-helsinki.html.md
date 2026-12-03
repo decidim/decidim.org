@@ -5,14 +5,12 @@ subtitle: An interview with Sanna Moisala, Project manager of participatory serv
 website: https://omastadi.hel.fi/?locale=en
 website_link_text: Helsinki's Participatory platform
 gallery:
-  - image: /uploads/use-case-helsinki-01-banner.png
+  - image: /uploads/HELSINKI.png
     alt: ''
 type: Participatory Budgeting
 target: Helsinki Citizens
 components_used: []
 region: Finland
-process_title: ''
-process_subtitle: ''
 results_title: ''
 results: []
 results_conclusion: ''
@@ -27,6 +25,8 @@ description: |-
   Over the years we've done a lot of development to make sure that the city's participatory budgeting [OmaStadi](https://omastadi.hel.fi/) serves our processes as inclusively as possible with different devices so that everyone can be involved.
 
   Helsinki's experiences with Decidim have inspired other cities and towns in Finland to use Decidim as well in their participatory processes.
+process_title: ''
+process_subtitle: ''
 phases: []
 phases_conclusion: ''
 banner_title: Improvements to the Decidim core
@@ -38,10 +38,11 @@ optional_section_2_title: ''
 optional_section_2: ''
 optional_section_3_title: ''
 optional_section_3: ''
-testimonial_link: ''
-testimonial_link_text: ''
+testimonial: ''
 partners:
   - logo: /uploads/use-case-helsinki-logo.svg
     name: Helsinki
 collaboration_text: ''
+testimonial_link: ''
+testimonial_link_text: ''
 ---
