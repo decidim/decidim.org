@@ -1,11 +1,11 @@
 ---
-date: "2026-01-04"
+date: 2026.01.04
 title: 'Brazils Participatory Plurianual Plan: embedding citizen participation in federal strategic planning'
 subtitle: A strategic planning process that led to the launch of the Brasil Participativo platform
 website: https://brasilparticipativo.presidencia.gov.br/
 website_link_text: Brasil Participativo
 gallery:
-  - image: /uploads/use-case-brazil-01-banner.svg
+  - image: /uploads/BRASIL.png
     alt: ''
 type: Strategic Planning
 target: Brazilian citizens, public representatives, civil society organisations (NGOs), social movements, social programs beneficiaries
@@ -19,10 +19,10 @@ region: Brazil
 results_title: ''
 results:
   - metric: Proposals submitted
-    value: 'Proposals submitted in the Plan Plurianual (2024-2027): 8,254 proposals'
-    label: ''
+    value: '8,254'
+    label: Proposals submitted in the Plan Plurianual (2024-2027)
   - metric: Total participants
-    value: 'Total participants: 1,419,729 direct interactions, all validated through Brazil’s secure public digital identity system'
+    value: '1,419,729'
     label: ''
 results_conclusion: 76% of proposals were incorporated into the Plan, 58% were fully integrated and 14% were partially integrated and 40 Government Ministries and Agencies were involved
 description_title: Key points
@@ -43,14 +43,14 @@ phases:
     count_label: (April to July 2023)
     body: This is the first participatory phase of the process using the Brasil Participativo platform.
     components:
-      - description: '**Proposals:** This component allowed the gathering of proposals by thousands of people across the country. Participants could submit and vote on proposals structured by thematic areas aligned with each ministry.'
-      - description: '**Blog:** This component served as a communication and dissemination tool for sharing information about the current process and phases. The continuous update allowed to promote transparency and openness of the process.'
+      - description: '**[Proposals:](https://brasilparticipativo.presidencia.gov.br/processes/programas/f/2/)** This component allowed the gathering of proposals by thousands of people across the country. Participants could submit and vote on proposals structured by thematic areas aligned with each ministry.'
+      - description: '[**Blog:** ](https://brasilparticipativo.presidencia.gov.br/processes/brasilparticipativo/f/26/posts)This component served as a communication and dissemination tool for sharing information about the current process and phases. The continuous update allowed to promote transparency and openness of the process.'
   - title: Prioritization
     count_label: ''
     body: During the same period, participants could vote to prioritize 89 proposals presented by federal government ministries.
     components:
-      - description: '**Proposals:** Again, this component was used to collect votes according to participants preferences.'
-      - description: '**Blog:** The follow-up process was communicated using the blog component and the prioritised proposals were exposed to participants.'
+      - description: '**[Proposals:](https://brasilparticipativo.presidencia.gov.br/processes/programas/f/1/)** Again, this component was used to collect votes according to participants preferences.'
+      - description: '[**Blog:** ](https://brasilparticipativo.presidencia.gov.br/processes/programas/f/84/)The follow-up process was communicated using the blog component and the prioritised proposals were exposed to participants.'
   - title: Submission and Validation by the Ministries
     count_label: (August 2023)
     body: The proposals prioritised by participants were consolidated into a report and sent for analysis by the ministries, who validated and incorporated the suggestions into the final plan.
@@ -127,6 +127,6 @@ partners:
   - logo: /uploads/use-case-brazil-dataprev-logo.png
     name: Dataprev
 collaboration_text: This use case has been written in collaboration with the Secretaria-Geral da Presidência da República, Cidade Democratica, University of Brasilia and LabLivre
-testimonial_link_text: President’s speech presenting the participatory process
 testimonial_link: https://www.youtube.com/watch?v=gTImfgUw6v4
+testimonial_link_text: President’s speech presenting the participatory process
 ---
