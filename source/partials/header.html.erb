@@ -35,7 +35,7 @@
           links: [
             { text: t("nav.used_by"), url: "#{t(:path)}/usedby" },
             { text: t("nav.installations"), url: "#{t(:path)}/installations" },
-            { text: t("nav.case-studies"), url: "#{t(:path)}/case-studies" }
+            { text: t("nav.case-studies"), url: url("/case-studies") }
           ]
         } %>
 
@@ -54,14 +54,14 @@
           title: t("nav.community"),
           links: [
             { text: "Metadecidim", url: "#{t(:path)}/community" },
-            { text: t("nav.partners"), url: "#{t(:path)}/partners" }
+            { text: t("nav.partners"), url: url("/partners") }
           ]
         } %>
 
         <%= partial "partials/nav-dropdown", locals: {
           title: t("nav.news"),
           links: [
-            { text: t("nav.blog"), url: "#{t(:path)}/blog" },
+            { text: t("nav.blog"), url: url("/blog") },
             { text: t("nav.press"), url: "#{t(:path)}/press" }
           ]
         } %>
@@ -96,7 +96,7 @@
         links: [
           { text: t("nav.used_by"), url: "#{t(:path)}/usedby", class: "block" },
           { text: t("nav.installations"), url: "#{t(:path)}/installations", class: "block py-4" },
-          { text: t("nav.case-studies"), url: "#{t(:path)}/case-studies", class: "block pb-4" }
+          { text: t("nav.case-studies"), url: url("/case-studies"), class: "block pb-4" }
         ]
       } %>
 
@@ -119,7 +119,7 @@
         list_padding: "pl-4",
         links: [
           { text: "Metadecidim", url: "#{t(:path)}/community", class: "block" },
-          { text: t("nav.partners"), url: "#{t(:path)}/partners", class: "block py-4" }
+          { text: t("nav.partners"), url: url("/partners"), class: "block py-4" }
         ]
       } %>
 
@@ -128,7 +128,7 @@
         title: t("nav.news"),
         list_padding: "pl-4",
         links: [
-          { text: t("nav.blog"), url: "#{t(:path)}/blog", class: "block pb-4" },
+          { text: t("nav.blog"), url: url("/blog"), class: "block pb-4" },
           { text: t("nav.press"), url: "#{t(:path)}/press", class: "block pb-4" }
         ]
       } %>
