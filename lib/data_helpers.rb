@@ -21,6 +21,15 @@ module DataHelpers
     data.select { |_, m| m["home"] }
   end
 
+  # Extract the data files that has the usedby=true key and value
+  # Used for the installations in the used by page
+  #
+  # @param data [Middleman::Util::EnhancedHash] The data hash from Middleman
+  # @return [Middleman::Util::EnhancedHash]
+  def data_select_usedby(data)
+    data.select { |_, m| m["usedby"] }
+  end
+
   # Extract from the data files that has the footer=true key and value
   # Used for the social media links in the footer
   #
@@ -42,6 +51,29 @@ module DataHelpers
     else
       data.sort_by { |_, m| m[type] }
     end
+  end
+
+  # Select the blog resources to render as cards.
+  #
+  # @param resources [Array] The blog articles
+  # @param slugs [Array<String>, nil] Restrict (and order) to the articles whose URL includes one of these slugs
+  # @param limit [Integer, nil] Maximum number of articles to return
+  # @return [Array]
+  def select_blog_cards(resources, slugs: nil, limit: nil)
+    resources = slugs.map { |s| resources.find { |r| r.url.include?(s) } }.compact if slugs
+    limit ? resources.first(limit) : resources
+  end
+
+  # Orders the press media hits for display, most recent first
+  # Dates are required in the admin panel, which writes them as YYYY.MM.DD
+  # so Middleman loads them as Date objects
+  # Used for the media highlights in the press page
+  #
+  # @param media [Hash] A hash with the file name of the media hit as key and the middleman data hash as value
+  #                    example: data.media
+  # @return [Array<String, Middleman::Util::EnhancedHash>]
+  def data_sort_media_by_date(media)
+    media.to_a.sort_by { |_, m| m["date"] }.reverse
   end
 
   # Clean an HTML string from image tags

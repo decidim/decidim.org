@@ -1,44 +1,44 @@
-decidim:
+product:
   - name: nav.first-steps
     url: /first-steps
   - name: nav.features
     url: /features
-  - name: nav.used_by
-    url: /usedby
-  - name: nav.installations
-    url: /installations
-  - name: nav.demo
-    url: https://try.decidim.org/
   - name: nav.modules
     url: /modules
   - name: nav.docs.title
     url: /documentation
-  - name: nav.code
-    url: https://github.com/decidim/decidim
 
-about_us:
+in_use:
+  - name: nav.used_by
+    url: /usedby
+  - name: nav.installations
+    url: /installations
+  - name: nav.case-studies
+    url: /case-studies
+
+about:
   - name: nav.association
     url: /about
-  - name: nav.community
-    url: /community
-  - name: nav.contract
-    url: /contract
-  - name: nav.partners
-    url: /partners
-  - name: nav.faqs
-    url: /faqs
+  - name: nav.team
+    url: /team
+  - name: nav.book
+    url: /book
+  - name: nav.supporters
+    url: /supporters
   - name: nav.contact
     url: /contact
 
-stay_up_to_date:
-  - name: nav.blog
-    url: /blog
-  - name: nav.book
-    url: /book
+community:
+  - name: nav.community
+    url: /community
+  - name: nav.partners
+    url: /partners
+
+news:
   - name: nav.press
     url: /press
-  - name: nav.academy
-    url: https://www.zotero.org/groups/1607464/metadecidim/collections/DWR7CKGM
+  - name: nav.blog
+    url: /blog
 
 legal:
   - name: nav.legal-notice
@@ -47,53 +47,56 @@ legal:
     url: /privacy-policy
   - name: nav.trademark
     url: /trademark-policy
+  - name: nav.transparency-portal
+    url: /transparency-portal
+
+faqs:
+  - name: nav.faqs
+    url: /faqs
 
 social_media:
+  - name: GitHub
+    icon: ri-github-fill
+    url: https://github.com/decidim/decidim
+    footer: true
+    press: true
   - name: Twitter
     icon: ri-twitter-fill
     url: https://twitter.com/decidim_org
     footer: true
+    press: false
+  - name: YouTube
+    icon: ri-youtube-line
+    url: https://www.youtube.com/channel/UCbxXpC5MmKImcGFzUJxdAUw
+    footer: true
+    press: true
+  - name: Instagram
+    icon: ri-instagram-line
+    url: https://www.instagram.com/decidim_org/
+    footer: true
+    press: true
   - name: Telegram
-    icon: ri-telegram-fill
+    icon: ri-telegram-line
     url: https://t.me/s/decidim
     footer: true
+    press: true
   - name: Matrix
-    icon: ri-markdown-fill
+    icon: /uploads/logo-element.svg
     url: https://matrix.to/#/#decidim:matrix.org
     footer: true
+    press: true
   - name: Mastodon
     icon: ri-mastodon-fill
     url:  https://freeradical.zone/@decidim
-    footer: false
-  - name: YouTube
-    icon: ri-youtube-fill
-    url: https://www.youtube.com/channel/UCbxXpC5MmKImcGFzUJxdAUw
     footer: true
-  - name: Instagram
-    icon: ri-instagram-fill
-    url: https://www.instagram.com/decidim_org/
-    footer: true
+    press: true
   - name: Linkedin
-    icon: ri-linkedin-fill
+    icon: ri-linkedin-box-fill
     url: https://gt.linkedin.com/company/decidim/
-    footer: false
-  - name: GitHub
-    icon: ri-github-fill
-    url: https://github.com/decidim/decidim
-    footer: false
-  - name: OpenCollective
-    icon: ri-donut-chart-fill
-    url: https://opencollective.com/decidim
     footer: true
-  - name: Spotify
-    icon: ri-spotify-fill
-    url: https://open.spotify.com/show/1Cf4HJkv3M3SYanO8iEE1t
+    press: true
+  - name: BlueSky
+    icon: ri-bluesky-fill
+    url: https://bsky.app/profile/decidim.org
     footer: false
-  - name: iVoox
-    icon: ri-information-fill
-    url: https://www.ivoox.com/en/podcast-radio-decidim_sq_f1990276_1.html
-    footer: false
-  - name: XRCB
-    icon: ri-close-fill
-    url: https://xrcb.cat/ca/radio/radio-decidim/
-    footer: true
+    press: true

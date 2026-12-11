@@ -1,6 +1,12 @@
 module.exports = {
   content: ["./source/**/*.{html,js,erb}"],
-  safelist: [{ pattern: /.*/ }], // uncomment to disable purging
+  safelist: [
+    'prose-li:!mt-0',
+    'prose-ul:!mt-0',
+    'prose-li:!mb-0',
+    'prose-p:!mt-0',
+    'prose-li:marker:text-black',
+  ],
   theme: {
     colors: {
       red: {
@@ -21,7 +27,7 @@ module.exports = {
     container: {
       center: true,
       padding: {
-        DEFAULT: "1.5rem",
+        DEFAULT: "1.25rem",
         md: "4rem",
         xl: "10.625rem",
       },
@@ -58,5 +64,7 @@ module.exports = {
       },
     },
   },
-  plugins: [require("@tailwindcss/typography")],
+  plugins: [require("@tailwindcss/typography"),
+    require("@tailwindcss/line-clamp")
+  ]
 };

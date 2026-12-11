@@ -21,35 +21,39 @@ RSpec.describe "language selector", type: :feature do
     expect(page).to have_css "nav details"
   end
 
-  it "displays Castellano in the language selector" do
-    within "nav details" do
-      expect(page).to have_text "Castellano"
+  it "displays the current language name in the summary" do
+    within first("details.no-animate summary") do
+      expect(page).to have_content "Català"
     end
+  end
+
+  it "does not display the locale code in the summary" do
+    within first("details.no-animate summary") do
+      expect(page).to have_no_content "CA"
+    end
+  end
+
+  it "displays Castellano in the language selector" do
+    expect(page).to have_css "details.no-animate", text: "Castellano"
   end
 
   it "displays Català in the language selector" do
-    within "nav details" do
-      expect(page).to have_text "Català"
-    end
+    expect(page).to have_css "details.no-animate", text: "Català"
   end
 
   it "displays English in the language selector" do
-    within "nav details" do
-      expect(page).to have_text "English"
-    end
+    expect(page).to have_css "details.no-animate", text: "English"
   end
 
   it "displays Français in the language selector" do
-    within "nav details" do
-      expect(page).to have_text "Français"
-    end
+    expect(page).to have_css "details.no-animate", text: "Français"
   end
 
   it "changes the locale to English when clicked" do
-    within "nav details" do
+    within first("details.no-animate") do
       click_link "English", visible: false
     end
 
-    expect(page).to have_content "Decidim is a digital platform for citizen participation"
+    expect(page).to have_content "A digital platform for participation and community governance."
   end
 end

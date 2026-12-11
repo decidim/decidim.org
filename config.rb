@@ -58,7 +58,7 @@ page "/*.json", layout: false
 page "/*.txt", layout: false
 
 # Blog
-activate :blog do |blog|
+activate :blog, name: "blog" do |blog|
   blog.paginate = false
   blog.layout = "blog_layout"
   blog.permalink = "blog/{year}-{month}-{day}-{title}.html"
@@ -68,6 +68,15 @@ activate :blog do |blog|
   blog.calendar_template = "blog/calendar.html"
 end
 
+# Partners layout
+activate :blog, name: "partners" do |partners|
+  partners.paginate = false
+  partners.layout = "partners_layout"
+  partners.permalink = "partners/en/{title}.html"
+  partners.sources = "partners/en/{title}.html"
+  partners.default_extension = ".md"
+end
+
 configure :build do
   activate :images
 end
@@ -75,3 +84,12 @@ end
 # Copy Netlify's configurations file on build
 proxy "_redirects", "netlify-redirects", ignore: true
 proxy "_headers", "netlify-headers", ignore: true
+
+# Case studies
+activate :blog, name: "case_studies" do |cs|
+  cs.paginate = false
+  cs.layout = "case_studies_layout"
+  cs.permalink = "case-studies/{title}.html"
+  cs.sources = "case-studies/en/{title}.html"
+  cs.default_extension = ".md"
+end

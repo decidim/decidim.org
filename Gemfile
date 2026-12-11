@@ -2,9 +2,13 @@
 
 source "https://rubygems.org"
 
+gem "base64", "~> 0.3"
+gem "bigdecimal", "~> 4.1"
+gem "drb", "~> 2.2"
 gem "i18n-tasks", "~> 1.0"
 gem "middleman", "~> 4.4"
 gem "middleman-livereload", "~> 3.4"
+gem "mutex_m", "~> 0.3"
 gem "tzinfo-data", platforms: [:mswin, :mingw, :jruby]
 gem "wdm", "~> 0.1", platforms: [:mswin, :mingw]
 
@@ -26,7 +30,9 @@ gem "rubocop-rspec", "~> 3.0"
 gem "rubocop-rspec_rails", "~> 2.29"
 
 group :test do
-  gem "capybara", "~> 3.37"
+  gem "capybara", "~> 3.40"
+  gem "puma", "~> 6.0"
   gem "rake", "~> 13.0"
   gem "rspec", "~> 3.11"
+  gem "selenium-webdriver", "~> 4.32"
 end
