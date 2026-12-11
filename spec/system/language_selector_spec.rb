@@ -64,4 +64,38 @@ RSpec.describe "language selector", type: :feature do
     expect(page).to have_no_link(nil, href: %r{\A/ca/(?:blog|case-studies|partners)}, visible: :all)
     expect(page).to have_link(nil, href: "/ca/privacy-policy", visible: :all)
   end
+
+  it "does not show the selector on the blog", :aggregate_failures do
+    visit "/blog"
+
+    expect(page).to have_css "h1"
+    expect(page).to have_no_css "details.no-animate"
+  end
+
+  it "does not show the selector on case studies", :aggregate_failures do
+    visit "/case-studies"
+
+    expect(page).to have_css "h1"
+    expect(page).to have_no_css "details.no-animate"
+  end
+
+  it "does not show the selector on a case study", :aggregate_failures do
+    visit "/case-studies/the-japanese-case"
+
+    expect(page).to have_css "h1"
+    expect(page).to have_no_css "details.no-animate"
+  end
+
+  it "does not show the selector on partners", :aggregate_failures do
+    visit "/partners"
+
+    expect(page).to have_css "h1"
+    expect(page).to have_no_css "details.no-animate"
+  end
+
+  it "still shows the selector on a localised page with a similar name" do
+    visit "/ca/partnership-policy"
+
+    expect(page).to have_css "details.no-animate"
+  end
 end
