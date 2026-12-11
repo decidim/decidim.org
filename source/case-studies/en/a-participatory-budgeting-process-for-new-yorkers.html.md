@@ -5,7 +5,7 @@ subtitle: The People’s Money 3rd cycle engaged New Yorkers citywide across all
 website: https://www.participate.nyc.gov/processes/Citywidepb2024
 website_link_text: People's Money Process Cycle 3
 gallery:
-  - image: /uploads/NYC.png
+  - image: /uploads/NYC.jpg
     alt: ''
   - image: /uploads/Cycle 3 Implementation (1).png
     alt: ''
