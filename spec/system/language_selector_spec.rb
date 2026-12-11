@@ -56,4 +56,12 @@ RSpec.describe "language selector", type: :feature do
 
     expect(page).to have_content "A digital platform for participation and community governance."
   end
+
+  it "links to sections only generated in the main locale without the locale prefix", :aggregate_failures do
+    expect(page).to have_link(nil, href: "/blog", visible: :all)
+    expect(page).to have_link(nil, href: "/case-studies", visible: :all)
+    expect(page).to have_link(nil, href: "/partners", visible: :all)
+    expect(page).to have_no_link(nil, href: %r{\A/ca/(?:blog|case-studies|partners)}, visible: :all)
+    expect(page).to have_link(nil, href: "/ca/privacy-policy", visible: :all)
+  end
 end
