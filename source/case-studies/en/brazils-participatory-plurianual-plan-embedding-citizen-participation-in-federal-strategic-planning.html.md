@@ -5,7 +5,7 @@ subtitle: A strategic planning process that led to the launch of the Brasil Part
 website: https://brasilparticipativo.presidencia.gov.br/
 website_link_text: Brasil Participativo
 gallery:
-  - image: /uploads/use-case-brazil-01-banner.svg
+  - image: /uploads/BRASIL.png
     alt: ''
 type: Strategic Planning
 target: Brazilian citizens, public representatives, civil society organisations (NGOs), social movements, social programs beneficiaries
