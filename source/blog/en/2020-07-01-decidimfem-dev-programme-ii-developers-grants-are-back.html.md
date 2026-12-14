@@ -79,7 +79,7 @@ We developed this process as a result of the agreement between Decidim and Digit
 
 #### <a name="cast"></a> DECIDIMFEM DEV PROGRAMME 2: Regresan las Becas para desarrolladoras
 
-[Decidim](https://decidim.org/) es una plataforma tecnológica de código abierto para la participación democrática que permite a la ciudadanía incidir en la creación de políticas públicas citizenship centric y en la agenda política. A nivel global, [más de 150 instituciones y entidades](https://decidim.org/usedby/) utilizan el software actualmente.
+[Decidim](https://decidim.org/) es una plataforma tecnológica de código abierto para la participación democrática que permite a la ciudadanía incidir en la creación de políticas públicas citizenship centric y en la agenda política. A nivel global, [más de 150 instituciones y entidades](https://decidim.org/installations/) utilizan el software actualmente.
 
 Desde la comunidad Decidim, sabemos que el código crea marcos normativos y queremos que el nuestro y su desarrollo sean más inclusivos y diversos. Por ello, impulsamos DecidmFemDev Programme, una convocatoria para desarrolladoras de género femenino o no binario que persigue la paridad en el desarrollo del código de la plataforma Decidim, reforzando y facilitando la participación de éstas en la plataforma.
 
