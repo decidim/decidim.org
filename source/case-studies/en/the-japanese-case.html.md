@@ -5,7 +5,7 @@ subtitle: Six years of participatory policy-making, from a Smart City vision to 
 website: https://kakogawa.diycities.jp/
 website_link_text: Kakogawa instance
 gallery:
-  - image: /uploads/JAPAN.png
+  - image: /uploads/JAPAN(1).png
     alt: ''
   - image: /uploads/02_kakogawa_kakoterasu.jpg
     alt: ''
