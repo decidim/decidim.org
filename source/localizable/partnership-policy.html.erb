@@ -5,7 +5,7 @@ description:
 
 <section>
   <div class="container py-10 md:py-16">
-    <%= partial "partials/arrow-link", locals: { text: t("partnership-policy.back_to_partners"), url: "#{t(:path)}/partners", reverse: true, icon_classes: "w-5 h-5"} %>
+    <%= partial "partials/arrow-link", locals: { text: t("partnership-policy.back_to_partners"), url: url("/partners"), reverse: true, icon_classes: "w-5 h-5"} %>
     <div class="md:w-3/5 pt-6">
       <h1 class="h1 md:text-6xl md:whitespace-nowrap md:pb-10">
         <%= t("partnership-policy.title") %>
@@ -14,7 +14,7 @@ description:
         <%= t("partnership-policy.subtitle") %>
       </p>
       <p class="par-md text-black">
-        <%= I18n.t("partnership-policy.explanation", main_website_url: "#{t(:path)}/partners", readme_url: "https://github.com/decidim/decidim/blob/develop/README.adoc") %>
+        <%= I18n.t("partnership-policy.explanation", main_website_url: url("/partners"), readme_url: "https://github.com/decidim/decidim/blob/develop/README.adoc") %>
       </p>
       <div class="md:py-10 pt-10 pb-6">
         <h3 class="h3 pb-4"><%= t("partnership-policy.how_to.title") %></h3>

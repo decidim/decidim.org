@@ -23,7 +23,7 @@ collections:
     create: true
     identifier_field: title
     fields:
-      - {label: "Date", name: "date", widget: "datetime", date_format: "YYYY.MM.DD", time_format: false, required: true}
+      - {label: "Date", name: "date", widget: "datetime", type: "date", format: "YYYY.MM.DD", required: true}
       - {label: "Title", name: "title", widget: "string", required: true}
       - {label: "Subtitle", name: "subtitle", widget: "text", required: true}
       - {label: "Website", name: "website", widget: "string", type: "url", required: false}
@@ -138,7 +138,7 @@ collections:
     create: true
     identifier_field: name
     fields:
-      - {label: "Date", name: "date", widget: "datetime", date_format: "YYYY.MM.DD", time_format: false, required: true}
+      - {label: "Date", name: "date", widget: "datetime", type: "date", format: "YYYY.MM.DD", required: true}
       - {label: "Name", name: "name", widget: "string", required: true}
       - {label: "Subtitle", name: "subtitle", widget: "text", required: true}
       - {label: "URL", name: "url", widget: "string", required: true}
@@ -198,6 +198,6 @@ collections:
     create: true
     fields:
       - {label: "Title", name: "title", widget: "string", required: true}
-      - {label: "Date", name: "date", widget: "datetime", required: true, hint: "Publication date. Most recent are shown first.", date_format: "YYYY.MM.DD", time_format: false}
+      - {label: "Date", name: "date", widget: "datetime", type: "date", format: "YYYY.MM.DD", required: true, hint: "Publication date. Most recent are shown first."}
       - {label: "URL", name: "url", widget: "string", type: "url", required: true, hint: "Link to the article"}
       - {label: "Source", name: "source", widget: "string", required: true, hint: "Name of the publication, e.g. La Vanguardia"}
