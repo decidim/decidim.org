@@ -5,7 +5,7 @@ subtitle: The first participatory budgets in the city, or how to promote democra
 website: https://www.decidim.barcelona/
 website_link_text: Access the Decidim.Barcelona platform
 gallery:
-  - image: /uploads/BCN.png
+  - image: /uploads/BCN(1).png
     alt: ''
   - image: /uploads/use-case-barcelona-01-banner.jpg
     alt: A women's team of cricketers posing for a team photo
