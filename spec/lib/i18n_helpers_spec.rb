@@ -25,6 +25,18 @@ RSpec.describe I18nHelpers do
     end
   end
 
+  describe "#main_only_path?" do
+    let(:locale) { :ca }
+
+    it "matches the main-locale-only sections" do
+      expect(main_only_path?("/case-studies/the-japanese-case")).to be(true)
+    end
+
+    it "does not match pages that only start with the same name" do
+      expect(main_only_path?("/partnership-policy")).to be(false)
+    end
+  end
+
   describe "#current_path_for_locale" do
     subject { current_path_for_locale(locale, current_path) }
 

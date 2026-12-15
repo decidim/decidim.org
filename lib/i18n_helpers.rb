@@ -39,17 +39,23 @@ module I18nHelpers
 
   def url(path)
     # Don't append pathname if these match
-    return path if URI(path).scheme.present? || path.start_with?("/blog")
+    return path if URI(path).scheme.present? || main_only_path?(path)
 
     t(:path) + path
   end
 
   # Wheter if we show the language selector or not
-  # On the case of the blog section we don't, as we don't translate all the blog posts to all the locales
+  # On the case of the blog, case studies and partners sections we don't,
+  # as we don't translate all their content to all the locales
   #
   # @return [Boolean]
   def show_language_selector?
-    !current_page.path.include?("blog")
+    !main_only_path?(current_page.path)
+  end
+
+  # Sections that are only generated in the main locale.
+  def main_only_path?(path)
+    path.match?(%r{\A/?(?:blog|case-studies|partners)(?:/|$)})
   end
 
   # Return the display name for a locale, as defined in data/languages.yml.
