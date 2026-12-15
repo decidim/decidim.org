@@ -5,7 +5,7 @@ subtitle: An interview with Sanna Moisala, Project manager of participatory serv
 website: https://omastadi.hel.fi/?locale=en
 website_link_text: Helsinki's Participatory platform
 gallery:
-  - image: /uploads/HELSINKI.png
+  - image: /uploads/HELSINKI(1).png
     alt: ''
 type: Participatory Budgeting
 target: Helsinki Citizens
