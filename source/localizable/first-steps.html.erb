@@ -94,7 +94,7 @@ description:
         <%= t("first-steps.section2.title") %>
       </h2>
       <div class="hidden md:block">
-        <%= partial "partials/arrow-link-rounded", locals: { text: t("first-steps.section2.link"), url: "#{t(:path)}/case-studies" } %>
+        <%= partial "partials/arrow-link-rounded", locals: { text: t("first-steps.section2.link"), url: url("/case-studies") } %>
       </div>
     </div>
     <p class="par-md md:py-6 pt-5 max-w-prose text-black">
@@ -106,7 +106,7 @@ description:
       <%= partial "/partials/case-study-cards", locals: { limit: 3 } %>
     </div>
     <div class="md:hidden pb-10">
-      <%= partial "partials/arrow-link-rounded", locals: { text: t("first-steps.section2.link"), url: "#{t(:path)}/case-studies" } %>
+      <%= partial "partials/arrow-link-rounded", locals: { text: t("first-steps.section2.link"), url: url("/case-studies") } %>
     </div>
   </div>
 </section>
@@ -143,7 +143,7 @@ description:
         <p class="par-md max-w-prose text-black">
           <%= t("first-steps.section8.intro") %>
         </p>
-          <%= partial "partials/arrow-link", locals: { text: t("first-steps.section8.link"), url: "#{t(:path)}/partners", classes: "text-red-500 mt-auto block", span_classes: "text-[20px] leading-[28px]", icon_classes: "w-6 h-6" } %>
+          <%= partial "partials/arrow-link", locals: { text: t("first-steps.section8.link"), url: url("/partners"), classes: "text-red-500 mt-auto block", span_classes: "text-[20px] leading-[28px]", icon_classes: "w-6 h-6" } %>
       </div>
     </div>
     <div class="w-full md:w-2/5">
