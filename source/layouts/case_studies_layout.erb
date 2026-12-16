@@ -161,7 +161,7 @@
                   <div class="relative ml-4 pl-10 pb-6">
                     <div class="absolute left-0 top-0 bottom-0 w-[1px] bg-black z-0"></div>
                     <% if phase.body.present? %>
-                      <div class="par-md prose max-w-none pb-4 text-black">
+                      <div class="par-md prose prose-a:text-red-500 max-w-none pb-4 text-black">
                         <%= markdown(phase.body) %>
                       </div>
                     <% end %>
@@ -170,7 +170,7 @@
                         <p class="font-bold par-md"><%= t("case_studies.components") %></p>
                         <ul class="space-y-2">
                           <% phase.components.each do |component| %>
-                            <li class="par-md prose prose-li:marker:text-black inline text-black">
+                            <li class="par-md prose prose-a:text-red-500 prose-li:marker:text-black inline text-black">
                               <%= markdown(component.description) %>
                             </li>
                           <% end %>
@@ -201,7 +201,7 @@
                     <div class="relative ml-4 pl-6 pb-6">
                       <div class="absolute left-0 top-0 bottom-0 w-[1px] bg-black z-0"></div>
                       <% if phase.body.present? %>
-                        <div class="par-md prose max-w-none pb-4 text-black">
+                        <div class="par-md prose prose-a:text-red-500 max-w-none pb-4 text-black">
                           <%= markdown(phase.body) %>
                         </div>
                       <% end %>
@@ -210,7 +210,7 @@
                           <p class="font-bold par-md"><%= t("case_studies.components") %></p>
                           <ul class="space-y-2">
                             <% phase.components.each do |component| %>
-                              <li class="par-md prose prose-li:mt-0 prose-li:marker:text-black inline text-black">
+                              <li class="par-md prose prose-li:mt-0 prose-a:text-red-500 prose-li:marker:text-black inline text-black">
                                 <%= markdown(component.description) %>
                               </li>
                             <% end %>
